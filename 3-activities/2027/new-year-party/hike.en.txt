@@ -6,7 +6,7 @@ Status: Planned
 
 ----
 
-Place: 
+Place: Co-en
 
 ----
 
@@ -14,7 +14,7 @@ Location:
 
 ----
 
-Prefecture: 
+Prefecture: Ibaraki
 
 ----
 
@@ -22,31 +22,44 @@ Tags:
 
 ----
 
-Date: 
+Date: 2027-01-16
 
 ----
 
-Enddate: 
+Enddate: 2027-01-16
 
 ----
 
-Days: 
+Days: 1
 
 ----
 
-Organiser: select
+Organiser: kyoko-nomura
 
 ----
 
-Coorganiser: select
+Coorganiser: 
 
 ----
 
-Difficulty: 
+Difficulty: 1
 
 ----
 
 Description: 
+
+This year, instead of our usual year-end party, we will be having a New Year party!
+The party will be held at the co-working space next to Engi Beer Café.
+
+Time: 6:30 PM onwards
+
+This will be a potluck party, so please bring some food and drinks to share with everyone.
+
+No registration is required.
+
+Everyone is welcome! Feel free to bring your family and friends along.
+
+We look forward to seeing you there!
 
 ----
 
